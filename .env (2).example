@@ -1,6 +1,0 @@
-# Long random string; clients send it in the x-api-key header
-API_KEY=
-PORT=4000
-MAX_UPLOAD_MB=200
-# Your web app address, no trailing slash
-FRONTEND_URL=
