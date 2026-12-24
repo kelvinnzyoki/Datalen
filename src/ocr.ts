@@ -17,7 +17,7 @@ export async function readMedia(path: string, isVideo: boolean): Promise<Sightin
       ...(isVideo ? ["-t", "300"] : []),
       "-i", path, "-vf", filter,
       ...(isVideo ? [] : ["-frames:v", "1"]),
-      join(dir, "%06d.png"),
+      "-q:v", "3", join(dir, "%06d.jpg"),
     ], { timeout: 300_000 });
 
     const sightings: Sighting[] = [];
